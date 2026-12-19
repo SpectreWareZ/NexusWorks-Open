@@ -30,4 +30,4 @@ GitHub Actions builds every push and publishes the APK to the rolling
 - **Save / Load**: `files/scene.json` inside the app's data folder.
 - **Export OBJ**: writes to `Android/data/com.nexusworks.nexusworks/files/export/`.
 
-Select **Ground** in the object list (tap it in the viewport) to keep it from being exported.
+Ground is skipped by OBJ export so the floor does not end up in your model.
